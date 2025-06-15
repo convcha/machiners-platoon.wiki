@@ -33,3 +33,5 @@
   The workflows are specifically adapted for your Rust project with proper Rust toolchain setup, cargo commands, and
   Rust-specific quality checks.
 ```
+
+![CleanShot 2025-06-16 at 01 19 05@2x](https://github.com/user-attachments/assets/848fb9b2-72ca-4ee8-bd80-5e6f45b28d61)
